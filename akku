@@ -1,0 +1,14 @@
+def users_above_18(users):
+  
+    return [user['name'] for user in users if user['age'] > 18]
+
+
+# Example usage
+users_list = [
+    {'name': 'Akshay', 'age': 20},
+    {'name': 'Ravi', 'age': 17},
+    {'name': 'Priya', 'age': 22}
+]
+
+print(users_above_18(users_list))
+
